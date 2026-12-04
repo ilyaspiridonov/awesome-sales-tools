@@ -80,6 +80,7 @@ Tools for spotting relevant activity and deciding which accounts to approach; a 
 - [Bombora](https://bombora.com) - Intent data drawn from research activity across a publisher network. Use topic interest to prioritize accounts in your CRM and advertising campaigns.
 - [Common Room](https://www.commonroom.io) - Combined view of product usage, website visits, community activity and job changes. Connect these signals to contacts and accounts, prioritize them and assign follow-up.
 - [Demandbase One](https://www.demandbase.com) - Account intelligence with intent data and advertising. Find target accounts, map the people involved in a purchase and track their research interests.
+- [Groundsocial](https://groundsocial.dev) - Public social data API and remote MCP server covering Reddit, X, LinkedIn, Hacker News and 70+ other platforms. Find posts where people ask for a product like yours, and research prospects' public profiles and posts.
 - [RB2B](https://www.rb2b.com) - Website visitor identification with person-level matching limited to US visitors. See which visitors can be matched to professional profiles for follow-up.
 - [UserGems](https://www.usergems.com) - Job-change tracking for past customers and contacts. Find new sales opportunities when people who know your product move to another company.
 - [Warmly](https://warmly.ai) - Website visitor identification with live chat and lead routing. Use available visitor matches and browsing activity to start conversations or assign follow-up to a rep.
