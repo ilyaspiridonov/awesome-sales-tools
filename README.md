@@ -98,6 +98,7 @@ Tools for spotting relevant activity and deciding which accounts to approach; a 
 Workspaces for salespeople to plan and run outreach across several channels.
 
 - [Amplemarket](https://www.amplemarket.com) - Outbound sales software combining contact data, buying signals and deliverability tools. Find prospects and plan follow-up across multiple channels using their recent activity.
+- [GramClaw](https://gramclaw.com) - Telegram CRM and outreach workspace for sales and business development teams. Run personal follow-up sequences from your own Telegram accounts and track each conversation in a pipeline.
 - [Outreach](https://www.outreach.ai) - Sales engagement software with calling, deal management and forecasting. Organize rep follow-up, run email sequences and track deals through to the revenue forecast.
 - [Reply.io](https://reply.io) - Outreach sequences across email, LinkedIn, calls, SMS and WhatsApp, with an optional AI SDR. Find prospects and combine several channels in a meeting-booking campaign.
 - [Salesforge](https://www.salesforge.ai) - Email and LinkedIn outreach with multi-mailbox sending. Run follow-up sequences and handle replies from a shared inbox.
