@@ -54,6 +54,7 @@ Browse tools for finding prospects, running outreach, closing deals and keeping 
 - [BuiltWith](https://builtwith.com) - Database of the technologies used on websites. Find companies using particular software and build lists for prospecting.
 - [Cognism](https://www.cognism.com) - Contact and company database with mobile numbers and EMEA coverage. Find business contacts and add phone numbers and company details to existing records.
 - [Crunchbase](https://www.crunchbase.com) - Private-company database covering funding, leadership and company characteristics. Research target accounts and spot funding rounds or leadership changes that give you a reason to reach out.
+- [Graviola](https://graviola.dev/product) - People search and available professional contact data with MCP and REST API access. Connect an AI workflow to search people and organize contacts in a workspace.
 - [Kaspr](https://www.kaspr.io) - LinkedIn browser extension from Cognism. Look up contact details while browsing profiles and add them to prospect records.
 - [LeadMerlin](https://leadmerlin.com) - Local business data from Google Maps with owner names, checked emails, phone line types and website tech stack, via dashboard, API or agent skill. Build prospect lists of small businesses by trade and city and export them as CSV.
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - LinkedIn's lead and account search tool with alerts and InMail. Find relevant decision-makers, follow account updates and contact prospects on LinkedIn.
