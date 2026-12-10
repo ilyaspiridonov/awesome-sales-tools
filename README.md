@@ -59,6 +59,7 @@ Browse tools for finding prospects, running outreach, closing deals and keeping 
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - LinkedIn's lead and account search tool with alerts and InMail. Find relevant decision-makers, follow account updates and contact prospects on LinkedIn.
 - [Lusha](https://www.lusha.com) - Contact and company data available through an extension, CSV upload, or API. Look up business contacts and filter prospects by research activity on relevant topics.
 - [StackScan](https://www.stackscan.com) - Technology lookup and reverse technology search across millions of websites. Build account lists of companies running a given CMS, ecommerce platform or tool, filtered by country and industry.
+- [Whimbrel: Medtech Research](https://whimbrelresearch.com/) - Sales intelligence for firms that sell to US medical device companies. Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app.
 - [ZoomInfo](https://www.zoominfo.com) - Company and contact database with intent signals and website visitor identification. Build account lists, find contacts and prioritize companies showing relevant research or website activity.
 
 ## Data Enrichment and Contact Validation
