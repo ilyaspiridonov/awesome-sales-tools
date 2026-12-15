@@ -148,6 +148,7 @@ Tools centered on sending email campaigns and managing replies, with other chann
 - [La Growth Machine](https://lagrowthmachine.com) - Prospecting across LinkedIn, email, X and calls, including LinkedIn voice messages. Add missing prospect data and combine channel-specific steps in a follow-up sequence.
 - [Makelead](https://makelead.io) - French LinkedIn and X prospecting tool that starts from people who like or comment on posts in your market. Send an invitation, a message and two follow-ups that stop at the first reply.
 - [OutreachGenie](https://www.outreachgenie.ai/) - LinkedIn prospecting workspace with browser capture and CSV imports. Review lists and custom fields, then build reusable outreach flows and start campaigns.
+- [twtData](https://twtdata.com) - Exports the followers or following of public X (Twitter) accounts to CSV. Turn a competitor's or an event's audience into a prospect list with bios, locations and follower counts.
 
 ## Video Prospecting and Gifting
 
