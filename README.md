@@ -166,6 +166,7 @@ Tools centered on sending email campaigns and managing replies, with other chann
 - [Otter.ai](https://otter.ai) - Transcription for live meetings and imported audio. Summarize discussions and ask questions about them through AI chat.
 - [Realtimer](https://realtimer.ai) - Real-time call assistant for Mac with answers from your own documents. Get price, product and objection answers during Zoom, Meet, Teams or WhatsApp calls without a bot in the meeting.
 - [tl;dv](https://tldv.io) - Meeting recorder with a bot-free recording option. Generate meeting minutes, update CRM records and review calls for coaching.
+- [wa2agent](https://wa2agent.link) - Hosted, read-only WhatsApp MCP server for the buyer chats you choose. Track promised quotes and follow-up dates with Instinct or Muse.
 
 ## Demo Platforms
 
