@@ -219,6 +219,7 @@ Tools centered on sending email campaigns and managing replies, with other chann
 ## Customer Evidence, Advocacy and Referrals
 
 - [Influitive](https://influitive.com) - Customer advocacy communities with rewards programs. Invite customers to make referrals and share their experiences.
+- [RefCampaign](https://refcampaign.com) - Affiliate and referral program software for SaaS companies billed through Stripe. Track referred subscriptions, calculate recurring commissions and claw back commissions on refunds.
 - [Referral Rock](https://referralrock.com) - Referral, ambassador and affiliate program software. Give participants a portal, track referrals and manage rewards.
 - [Senja](https://senja.io) - Text and video testimonial collection with embeddable displays. Gather customer feedback through forms and publish it as widgets or testimonial walls.
 - [UserEvidence](https://userevidence.com) - Customer evidence software using surveys and sales calls. Turn customer feedback into testimonials, ROI statistics and proof pages for sellers to share.
