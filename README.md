@@ -229,6 +229,7 @@ Tools centered on sending email campaigns and managing replies, with other chann
 - [Backstory](https://www.backstory.ai) - Sales activity capture and engagement dashboards, formerly People.ai. Sync activity to the CRM and use it to review pipeline performance and forecasts.
 - [Dreamdata](https://dreamdata.io) - B2B revenue attribution connecting marketing and sales data. Trace pipeline and revenue back to the activities that contributed to them.
 - [HockeyStack](https://www.hockeystack.com) - Buyer journey analytics combining website, marketing, sales and CRM data. Review pipeline performance and connect marketing activities to revenue.
+- [Improvado](https://improvado.io/) - Marketing data platform for reporting across advertising, analytics, and CRM systems. Combine ad campaign and Salesforce data in a warehouse or BI tool.
 - [Ruler Analytics](https://www.ruleranalytics.com) - Revenue attribution across website visits and offline interactions. Connect those interactions to leads, opportunities and revenue.
 
 ## Sales Enablement and Training
