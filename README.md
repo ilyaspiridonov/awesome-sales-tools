@@ -120,6 +120,7 @@ Tools centered on sending email campaigns and managing replies, with other chann
 - [Instantly](https://instantly.ai) - Cold email platform with a lead database, warm-up and purchasable domains and mailboxes. Set up sending accounts, run campaigns and monitor deliverability in one place.
 - [lemlist](https://www.lemlist.com) - Email, LinkedIn and calling campaigns with a lead database and warm-up. Find prospects and combine email follow-ups with social messages and calls.
 - [Smartlead](https://www.smartlead.ai) - Cold email platform with mailbox rotation and warm-up. Distribute campaign sending across accounts and handle replies in a unified inbox.
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams for ICP prospecting, contact enrichment, and LinkedIn and email outbound campaigns, plus a remote OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`).
 
 ## Email Deliverability and Sending Infrastructure
 
