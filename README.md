@@ -47,6 +47,7 @@ Browse tools for finding prospects, running outreach, closing deals and keeping 
 - [Pipedrive](https://www.pipedrive.com) - CRM built around a visual sales pipeline. Move deals through stages, record sales activities and forecast revenue.
 - [Salesforce Sales Cloud](https://www.salesforce.com/sales/cloud/) - CRM with configurable sales workflows and territory management. Track accounts and deals, automate approvals and tailor forecasts to your sales process.
 - [Zoho CRM](https://www.zoho.com/crm/) - CRM in the Zoho suite with Blueprint process controls on paid tiers. Track deals and define the steps and required information for each sales stage.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflow automation with human approval gates.
 
 ## B2B Data and Sales Intelligence
 
