@@ -53,6 +53,7 @@ Browse tools for finding prospects, running outreach, closing deals and keeping 
 - [Apollo.io](https://www.apollo.io) - Contact and company database with built-in sequences and calling. Build prospect lists and start email or phone outreach from the same tool.
 - [BuiltWith](https://builtwith.com) - Database of the technologies used on websites. Find companies using particular software and build lists for prospecting.
 - [Cognism](https://www.cognism.com) - Contact and company database with mobile numbers and EMEA coverage. Find business contacts and add phone numbers and company details to existing records.
+- [County X-Dates](https://countyxdates.com) - Lists of US businesses with the day each commercial insurance policy ends and the current insurer, built for insurance agents. Time renewal calls before the owner renews, working from a file in Excel or from the list inside Claude.
 - [Crunchbase](https://www.crunchbase.com) - Private-company database covering funding, leadership and company characteristics. Research target accounts and spot funding rounds or leadership changes that give you a reason to reach out.
 - [Kaspr](https://www.kaspr.io) - LinkedIn browser extension from Cognism. Look up contact details while browsing profiles and add them to prospect records.
 - [LeadMerlin](https://leadmerlin.com) - Local business data from Google Maps with owner names, checked emails, phone line types and website tech stack, via dashboard, API or agent skill. Build prospect lists of small businesses by trade and city and export them as CSV.
