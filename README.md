@@ -269,6 +269,7 @@ Directories and review sites for further research and product comparisons.
 - [G2](https://www.g2.com) - Peer-review site for business software with category grids based on user satisfaction and market presence.
 - [Gartner Peer Insights](https://www.gartner.com/reviews/home) - Enterprise software reviews run by Gartner, organized by market.
 - [RevManic](https://revmanic.com) - Directory of revenue tools organized by sales stage, category and job to be done, with product profiles and comparisons.
+- [Sending Limits](https://sendinglimits.com/tools/) - Catalogue of outbound sales tools and reference of email, LinkedIn and messaging sending limits, with every price, plan and limit quoted from the vendor's own pages.
 - [TrustRadius](https://www.trustradius.com) - Business software review site with user reviews and product comparisons.
 
 ## Footnotes
