@@ -40,6 +40,7 @@ Browse tools for finding prospects, running outreach, closing deals and keeping 
 
 - [Attio](https://attio.com) - CRM with a flexible data model and email and calendar sync. Organize customer records around your sales process and automate follow-up sequences.
 - [Close](https://close.com) - Sales CRM for small teams with built-in calling, SMS and email. Contact prospects and track the resulting conversations and deals in one place.
+- [CRMforAgents](https://crmforagents.ai) - CRM built for AI agents, with an MCP server and REST API. Give each agent its own key and permissions, hold risky changes for approval and undo mistakes from the activity log.
 - [folk](https://www.folk.app) - Lightweight CRM with LinkedIn contact capture. Save prospects from LinkedIn, fill in missing contact details and send email campaigns.
 - [Honk](https://github.com/danii1/honk-crm) | [OSS](https://github.com/danii1/honk-crm/blob/master/LICENSE) - Self-hosted, agent-first CRM for leads, conversations, drafts, and follow-ups. Record outreach and review drafts and next steps from a dashboard, with an MCP server for the agent.
 - [HubSpot](https://www.hubspot.com) - CRM with a free tier and paid Sales, Marketing and Service hubs. Keep customer records, assign leads and track deals across teams.
