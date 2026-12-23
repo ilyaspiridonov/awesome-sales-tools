@@ -159,6 +159,7 @@ Tools centered on sending email campaigns and managing replies, with other chann
 ## Conversation Intelligence and Meeting Assistants
 
 - [Avoma](https://www.avoma.com) - Meeting assistant with scheduling and revenue forecasting. Capture notes and follow-ups and review calls to coach sales reps.
+- [Call.md](https://videodb.io/apps/call-md) - A meeting recorder that helps during the call. Ask Claude or ChatGPT about the live transcript and get coaching tips.
 - [Chorus](https://www.zoominfo.com/products/chorus) - Sales call recording and analysis from ZoomInfo. Review conversations and compare patterns across the team's calls.
 - [Dagmor](https://dagmor.app/) - Call recording review and customer-answer analysis for contact centres. Send a completed call campaign to read transcripts, use your own checks or a call-drafted script, and inspect human decisions, agent scores and coverage reports.
 - [Fathom](https://www.fathom.ai) - Meeting recorder with CRM sync. Turn calls into transcripts and summaries and review them for coaching.
