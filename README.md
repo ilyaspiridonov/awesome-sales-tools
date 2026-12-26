@@ -112,6 +112,7 @@ Tools that automate parts of prospect research, outreach, or reply handling; the
 - [GrowFast](https://growfast.sh) - AI sales agent that starts from your product's website. Find matching B2B companies, check the public page behind each contact address, and send the first emails.
 - [Oliv](https://www.oliv.ai) - AI agents for prospecting, deal follow-up and customer account management. Research prospects, prepare CRM updates and flag renewal risks or expansion opportunities.
 - [Regie.ai](https://regie.ai) - Prospecting workspace combining AI agents, a CRM and a dialer. Find target accounts and combine automated outreach with rep-led calls.
+- [Shamaon](https://shamaon.com) - Lead research connector for Claude, aimed at founders and freelancers. Find companies with a dated buying signal, check the quoted source, and plan LinkedIn outreach from the chat.
 
 ## Cold Email Platforms
 
