@@ -124,6 +124,7 @@ Tools centered on sending email campaigns and managing replies, with other chann
 ## Email Deliverability and Sending Infrastructure
 
 - [EasyDMARC](https://easydmarc.com) - Email authentication monitoring for DMARC, SPF and DKIM. Check domain configuration and work through the steps to enforce a DMARC policy.
+- [EasyLeadCloud MX Email Checker](https://easyleadcloud.com/tools/mx-email-checker) - Browser tool and open-source CLI/MCP server for DNS deliverability checks. Verify MX, SPF and DMARC records for domains before launching outbound campaigns.
 - [GlockApps](https://glockapps.com) - Inbox placement testing across mailbox providers. Send test messages to see whether they reach the inbox or spam folder.
 - [Google Postmaster Tools](https://postmaster.google.com) - Free dashboards for domains sending email to Gmail accounts. Check domain statistics and compliance with Google's sender requirements.
 - [Maildoso](https://maildoso.ai) - Outbound email infrastructure with automated DNS setup and warm-up. Set up sending domains and mailboxes and monitor their deliverability.
