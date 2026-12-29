@@ -52,6 +52,7 @@ Browse tools for finding prospects, running outreach, closing deals and keeping 
 
 - [Apollo.io](https://www.apollo.io) - Contact and company database with built-in sequences and calling. Build prospect lists and start email or phone outreach from the same tool.
 - [BuiltWith](https://builtwith.com) - Database of the technologies used on websites. Find companies using particular software and build lists for prospecting.
+- [clinko.ai](https://clinko.ai/en/) - Professional network searchable through an AI assistant. Look for people by role and employer, then request a conversation with a relevant match.
 - [Cognism](https://www.cognism.com) - Contact and company database with mobile numbers and EMEA coverage. Find business contacts and add phone numbers and company details to existing records.
 - [Crunchbase](https://www.crunchbase.com) - Private-company database covering funding, leadership and company characteristics. Research target accounts and spot funding rounds or leadership changes that give you a reason to reach out.
 - [Kaspr](https://www.kaspr.io) - LinkedIn browser extension from Cognism. Look up contact details while browsing profiles and add them to prospect records.
